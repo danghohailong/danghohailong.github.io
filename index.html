@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <!-- Final v7: intro trimmed to 17.56s, ending before character model appears -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfolio cá nhân của Đặng Hồ Hải Long - sinh viên Foreign Trade University, Khoa Kinh Tế Quốc Tế, định hướng tài chính định lượng." />
+  <title>Đặng Hồ Hải Long | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Noto+Serif:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/cursor_orb_64.png" type="image/png" />
+  <link rel="preload" href="assets/intro_upload_clean_4k.mp4" as="video" type="video/mp4" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="vfx-canvas" aria-hidden="true"></canvas>
+
+  <div id="custom-cursor" aria-hidden="true"></div>
+  <div id="cursor-trail" aria-hidden="true"></div>
+
+  <section id="intro-screen" class="intro-screen" aria-label="Màn mở đầu portfolio">
+    <video id="intro-video" class="intro-video" autoplay muted playsinline webkit-playsinline preload="auto" poster="assets/intro_poster.jpg" disablepictureinpicture controlslist="nodownload noplaybackrate nofullscreen">
+      <source src="assets/intro_upload_clean_4k.mp4" type="video/mp4" />
+    </video>
+    <div class="intro-vignette" aria-hidden="true"></div>
+  </section>
+
+  <audio id="background-music" src="assets/bgmusic.m4a" loop preload="auto"></audio>
+
+  <main id="site" class="site" aria-label="Nội dung portfolio">
+    <header class="hero section-shell" id="top">
+      <nav class="nav-bar" aria-label="Điều hướng chính">
+        <a href="#top" class="brand-mark" aria-label="Đặng Hồ Hải Long">Đặng Hồ Hải Long</a>
+        <div class="nav-links">
+          <a href="#profile">Giới thiệu</a>
+          <a href="#achievements">Thành tích</a>
+          <a href="#education">Học vấn</a>
+          <a href="#contact">Liên hệ</a>
+        </div>
+      </nav>
+
+      <div class="hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Foreign Trade University • Khoa Kinh Tế Quốc Tế</p>
+          <h1>Đặng Hồ<br>Hải Long</h1>
+          <p class="hero-lead">Sinh viên Foreign Trade University - Khoa Kinh Tế Quốc Tế, yêu thích nghiên cứu, tranh biện và các cuộc thi học thuật. Mục tiêu nghề nghiệp: chuyên gia tài chính định lượng.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn primary">Liên hệ</a>
+            <a href="#achievements" class="btn ghost">Xem thành tích</a>
+          </div>
+        </div>
+
+        <div class="portrait-zone reveal" aria-label="Ảnh chân dung Đặng Hồ Hải Long">
+          <div class="portrait-frame">
+            <span class="corner corner-tl"></span>
+            <span class="corner corner-tr"></span>
+            <span class="corner corner-bl"></span>
+            <span class="corner corner-br"></span>
+            <span class="aura-orb"></span>
+            <img src="assets/portrait.jpg" alt="Đặng Hồ Hải Long" />
+          </div>
+          <div class="portrait-caption">
+            <span>Portfolio cá nhân</span>
+            <strong>Định hướng tài chính định lượng</strong>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="profile" class="content-section section-shell">
+      <div class="section-title reveal">
+        <p>01</p>
+        <h2>Giới thiệu</h2>
+      </div>
+      <div class="glass-card profile-card reveal">
+        <p>Là sinh viên năm 03 của Trường Đại học Ngoại thương, tôi có niềm đam mê với nghiên cứu, trải nghiệm các cuộc thi và phát triển năng lực phân tích. Tôi định hướng trở thành chuyên gia trong lĩnh vực tài chính định lượng, nơi tư duy phản biện, dữ liệu và năng lực giao tiếp có vai trò quyết định.</p>
+        <div class="quick-stats">
+          <div><strong>FTU</strong><span>Foreign Trade University</span></div>
+          <div><strong>7.5</strong><span>IELTS Overall</span></div>
+          <div><strong>03</strong><span>Học bổng KKHT loại A</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="content-section section-shell split-section">
+      <div class="section-title reveal">
+        <p>02</p>
+        <h2>Kỹ năng</h2>
+      </div>
+      <div class="skill-grid">
+        <article class="glass-card skill-card reveal"><span>Thiết kế đồ họa</span><meter value="4" min="0" max="5"></meter><b>4/5</b></article>
+        <article class="glass-card skill-card reveal"><span>Tin học văn phòng</span><meter value="4" min="0" max="5"></meter><b>4/5</b></article>
+        <article class="glass-card skill-card reveal"><span>Giao tiếp tiếng Anh</span><meter value="5" min="0" max="5"></meter><b>5/5</b></article>
+        <article class="glass-card skill-card reveal"><span>Tư duy phản biện</span><meter value="5" min="0" max="5"></meter><b>5/5</b></article>
+        <article class="glass-card skill-card reveal"><span>Kỹ năng lãnh đạo</span><meter value="5" min="0" max="5"></meter><b>5/5</b></article>
+      </div>
+    </section>
+
+    <section id="achievements" class="content-section section-shell">
+      <div class="section-title reveal">
+        <p>03</p>
+        <h2>Thành tích</h2>
+      </div>
+      <div class="achievement-layout">
+        <div class="glass-card achievement-list reveal">
+          <ul>
+            <li>Quán quân cuộc thi Tôi Lên Tiếng 2026.</li>
+            <li>Á quân cuộc thi U-Xpress 2026.</li>
+            <li>Á quân cuộc thi Mastermind 2025.</li>
+            <li>Top 5 cuộc thi Economist Up 2026.</li>
+            <li>Giải Triển vọng cuộc thi khởi nghiệp AGRIUP 2024.</li>
+            <li>Top 100 cuộc thi Hành trình chinh phục tri thức 2025.</li>
+            <li>Ba lần nhận học bổng khuyến khích học tập loại A tại Trường Đại học Ngoại thương.</li>
+            <li>Giải Ba cấp Trường cuộc thi Sinh viên Nghiên cứu Khoa học năm 2024–2025.</li>
+            <li>Giải Nhì cấp Khoa cuộc thi Sinh viên Nghiên cứu Khoa học năm 2025–2026.</li>
+            <li>Giải Ba cấp Khoa cuộc thi Sinh viên Nghiên cứu Khoa học năm 2024–2025.</li>
+          </ul>
+        </div>
+        <div class="award-gallery reveal">
+          <figure><img src="assets/award_toilentieng.jpg" alt="Quán quân Tôi Lên Tiếng 2026"><figcaption>Tôi Lên Tiếng 2026</figcaption></figure>
+          <figure><img src="assets/award_uxpress.jpg" alt="Á quân U-Xpress 2026"><figcaption>U-Xpress 2026</figcaption></figure>
+          <figure><img src="assets/award_mastermind.jpg" alt="Á quân Mastermind 2025"><figcaption>Mastermind 2025</figcaption></figure>
+          <figure><img src="assets/award_economist.jpg" alt="Top 5 Economist Up 2026"><figcaption>Economist Up 2026</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="research" class="content-section section-shell">
+      <div class="section-title reveal">
+        <p>04</p>
+        <h2>Nghiên cứu</h2>
+      </div>
+      <div class="research-grid">
+        <article class="glass-card reveal">
+          <h3>Hành vi nghỉ việc thầm lặng</h3>
+          <p>Đồng tác giả bài báo về ảnh hưởng của mức độ phức tạp nhiệm vụ lên hành vi nghỉ việc thầm lặng, với vai trò điều tiết của nhúng sâu vào công việc và trao quyền tâm lý.</p>
+        </article>
+        <article class="glass-card reveal">
+          <h3>Blended Learning</h3>
+          <p>Đồng tác giả bài viết về góc nhìn của giảng viên và sinh viên đối với mô hình học tập kết hợp, đánh giá mức độ sẵn sàng và hàm ý cho giáo dục đại học tại Việt Nam.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="education" class="content-section section-shell two-column">
+      <div class="section-title reveal">
+        <p>05</p>
+        <h2>Học vấn & chứng chỉ</h2>
+      </div>
+      <div class="glass-card timeline reveal">
+        <div class="timeline-item">
+          <span>Trường THPT Liên Hà</span>
+          <p class="grade-line">GPA lớp 10: <b class="number-glow">9.2</b> • GPA lớp 11: <b class="number-glow">9.6</b> • GPA lớp 12: <b class="number-glow">9.2</b></p>
+        </div>
+        <div class="timeline-item">
+          <span>Foreign Trade University - Khoa Kinh Tế Quốc Tế</span>
+          <div class="grade-grid" aria-label="GPA đại học">
+            <span>HK I năm nhất <b class="number-glow">3,6</b></span>
+            <span>HK II năm nhất <b class="number-glow">4.0</b></span>
+            <span>HK I năm hai <b class="number-glow">4.0</b></span>
+            <span>HK II năm hai <b class="number-glow">4.0</b></span>
+          </div>
+        </div>
+        <div class="cert-row">
+          <div><strong>IELTS</strong><span><em class="number-glow">7.5</em> Overall</span></div>
+          <div><strong>MOS Excel</strong><span><em class="number-glow">975</em>/1000</span></div>
+          <div><strong>MOS Word</strong><span><em class="number-glow">925</em>/1000</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="activities" class="content-section section-shell">
+      <div class="section-title reveal">
+        <p>06</p>
+        <h2>Hoạt động ngoại khóa</h2>
+      </div>
+      <div class="activity-grid">
+        <article class="glass-card reveal">
+          <span>2023–2024</span>
+          <h3>Thành viên Ban Nghệ thuật – Đoàn Thanh niên</h3>
+          <p>Biểu diễn và tham gia tổ chức sự kiện tại Trường Đại học Ngoại thương.</p>
+        </article>
+        <article class="glass-card reveal">
+          <span>2022–2024</span>
+          <h3>Thành viên Ban Chuyên môn – CLB Tranh biện Liên Hà</h3>
+          <p>Tham gia các giải đấu tranh biện quy mô toàn quốc.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="content-section section-shell contact-section">
+      <div class="section-title reveal">
+        <p>07</p>
+        <h2>Liên hệ</h2>
+      </div>
+      <div class="glass-card contact-card reveal">
+        <a class="contact-item" href="tel:0962706169">
+          <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" role="img" aria-label="Điện thoại"><path d="M7.2 2.8 10 5.6c.5.5.6 1.2.2 1.8L9 9.1c1 2 2.7 3.7 5.8 5.8l1.7-1.2c.6-.4 1.3-.3 1.8.2l2.8 2.8c.5.5.6 1.3.1 1.9-1 1.5-2.7 2.4-4.5 2.2C9.6 20.1 3.9 14.4 3.2 7.3 3 5.5 3.9 3.8 5.4 2.8c.6-.4 1.4-.4 1.8 0Z"/></svg></span>
+          <span class="contact-copy"><small>Điện thoại</small><strong>0962706169</strong></span>
+        </a>
+        <a class="contact-item" href="mailto:danghohailong@gmail.com">
+          <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" role="img" aria-label="Email"><path d="M4.8 5h14.4A2.8 2.8 0 0 1 22 7.8v8.4a2.8 2.8 0 0 1-2.8 2.8H4.8A2.8 2.8 0 0 1 2 16.2V7.8A2.8 2.8 0 0 1 4.8 5Zm.3 2.6 6.1 4.7c.5.4 1.1.4 1.6 0l6.1-4.7H5.1Zm14.2 2.1-5.4 4.1a3.2 3.2 0 0 1-3.8 0L4.7 9.7v6.2c0 .5.4.9.9.9h12.8c.5 0 .9-.4.9-.9V9.7Z"/></svg></span>
+          <span class="contact-copy"><small>Email</small><strong>danghohailong@gmail.com</strong></span>
+        </a>
+        <span class="contact-item">
+          <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" role="img" aria-label="Địa chỉ"><path d="M12 2.5a7 7 0 0 1 7 7c0 5.3-7 12-7 12s-7-6.7-7-12a7 7 0 0 1 7-7Zm0 9.7a2.7 2.7 0 1 0 0-5.4 2.7 2.7 0 0 0 0 5.4Z"/></svg></span>
+          <span class="contact-copy"><small>Địa chỉ</small><strong>Xóm Ngoài, Uy Nỗ, Đông Anh, Hà Nội</strong></span>
+        </span>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
